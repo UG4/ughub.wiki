@@ -5,7 +5,7 @@ The following paragraphs will explain how to obtain and install ughub.
 ### Python
 ughub requires _**Python**_ 2.x to run, recommended is Python 2.7. Please make sure that python is installed by executing the following command:
 
-    python2 --version
+    python --version
 
 If it is not yet installed, please do one of the following:
 
