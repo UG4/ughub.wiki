@@ -13,7 +13,7 @@ As a Linux user, use your package manager to install it, e.g.:
 
     sudo apt-get install python
 
-Mac and Windows users can download an installer from
+Mac and Windows users can download an installer from  
 https://www.python.org/downloads/release/python-2710/
 
 ### Git
