@@ -73,9 +73,56 @@ Which and how many packages are displayed depends on the registered package-sour
 
     ughub listsources
 
-In order to add new packkage-sources, ughub provides the command 'addsource'. Theoretically, anybody can create new package-sources and host them e.g. on github. UG4's public package-source is hosted at
+To install a package, simply execute ughub install with one or more of the available packages:
+
+    ughub install ConvectionDiffusion
+
+Dependent packages will now be automatically installed.
+
+In order to add new package-sources, ughub provides the command 'addsource'. Theoretically, anybody can create new package-sources and host them e.g. on github. UG4's public package-source is hosted at
 
 https://github.com/UG4/ug4-packages
 
 Feel free to clone it, to add your publicly available packages and to place a merge request.
 
+# Compilation of UG4
+
+## Prerequisites
+In order to build UG4, you'll need a C++ compiler (e.g. g++ or clang) and cmake.
+
+## Preparations
+Before compiling UG4, please add the following line to your $HOME/.bashrc or $HOME/.bash_profile file:
+
+    source $HOME/ug4/ugcore/scripts/shell/ugbash
+
+and reload your .bashrc or .bash_profile files, e.g.:
+
+    source $HOME/.bash_profile
+
+## Configuring and building
+First create a build directory:
+
+    cd $HOME/ug4
+    mkdir build
+    cd build
+
+Now run cmake:
+
+    cmake ..
+
+In order to activate an installed plugin, specify the cmake option -DPLUGIN_NAME=ON:
+
+    cmake -DConvectionDiffusion=ON ..
+
+You may also activate or deactivate all installed plugins at once:
+
+    cmake -DENABLE_ALL_PLUGINS=ON ..
+    cmake -DDISABLE_ALL_PLUGINS=ON ..
+
+Some options speed up compilation considerably. E.g. if you only consider problems in two and three dimensional space and only need scalar matrix coefficients, you may use the following cmake options:
+
+    cmake -DDIM="2;3" -DCPU=1 ..
+
+Once everything is prepared, call make to build UG4:
+
+    make -j2
