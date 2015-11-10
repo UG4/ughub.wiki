@@ -4,11 +4,13 @@ The following paragraphs will explain how to obtain and install ughub.
 ## Prerequisites
 ### Python
 ughub requires _**Python**_ 2.x to run, recommended is Python 2.7. Please make sure that python is installed by executing the following command:
+
     python2 --version
 
 If it is not yet installed, please do one of the following:
 
 As a Linux user, use your package manager to install it, e.g.:
+
     sudo apt-get install python
 
 Mac and Windows users can download an installer from
@@ -20,27 +22,60 @@ Please also make sure that _**git**_ is installed on your system.
 
 ##Downloading ughub (Mac-OSX, Linux)
 Please clone the github repository, e.g. by executing the following commands:
+
     cd $HOME
-    git clone github/ug4/ughub.git
+    git clone https://github.com/UG4/ughub
 
 This will download ughub to _$HOME/ughub_. You may of course clone the repository to any other location. Simply replace _$HOME/ughub_ with your path for the remainder of this introduction.
 
 Please make sure to update your ughub installation from time to time by executing
+
     cd $HOME/ughub
     git pull
 
 
 ## Installing ughub (Mac-OSX, Linux)
 ughub should run out of the box. However, in order to execute it from any path, you should either edit your PATH environment variable by adding the following line to your $HOME/.bash_profile or $HOME/.bashrc file
+
     export PATH=$PATH:$HOME/ughub
 
 or create a link to $HOME/ughub/ughub from within a path which is already contained in your PATH variable, e.g., like this
+
     cd $HOME/bin
     ln -s $HOME/ughub/ughub ughub
 
-If you choose to edit your PATH variable, please make sure to reload your .bash_profile or .bashrc files:
-    source $HOME/.bash_profile (or source $HOME/.bashrc)
+If you choose to edit your PATH variable, please make sure to reload your .bash_profile or .bashrc files, e.g.:
+
+    source $HOME/.bash_profile
 
 
 # First steps
-ughub serves as a package management tool for the UG4 simulation framework.
+ughub serves as a package management tool for the UG4 simulation framework. Use the following command to get some help on ughub's usage:
+
+    ughub help
+
+One typically starts by creating a directory into which all UG4 related packages shall be installed (again, the exact path is arbitrary):
+
+    cd $HOME
+    mkdir ug4
+
+Now we can initialize this directory for usage with ughub:
+
+    cd $HOME/ug4
+    ughub init
+
+This creates a local CMakeLists.txt file and creates a hidden folder '.ughub' in which package-sources are maintained. All further calls to ughub from within the directory tree located at $HOME/ug4 will now relate to this main directory.  
+To view a list of available packages, execute
+
+    ughub listpackages
+
+Which and how many packages are displayed depends on the registered package-sources. To view all registered sources execute
+
+    ughub listsources
+
+In order to add new packkage-sources, ughub provides the command 'addsource'. Theoretically, anybody can create new package-sources and host them e.g. on github. UG4's public package-source is hosted at
+
+https://github.com/UG4/ug4-packages
+
+Feel free to clone it, to add your publicly available packages and to place a merge request.
+
