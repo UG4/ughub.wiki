@@ -1,5 +1,5 @@
 # Installation
-The following paragraphs will explain how to obtain and install ughub.
+The following paragraphs will explain how to obtain and install **ughub**. In the next section a short overview on how to install **UG4** with ughub and on how to build UG4 is given.
 
 ## Prerequisites
 
