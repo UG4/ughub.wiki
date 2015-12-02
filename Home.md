@@ -6,8 +6,7 @@ The following paragraphs will explain how to obtain and install ughub.
 ### Terminal / Shell
 **Mac-OSX** and **Linux** (**Unix**) users should be able to use their default terminal application to execute the commands below.
 
-**Windows** users should use the _**PowerShell**_ in order to benefit from scripts provided with UG4. The PowerShell is preinstalled from Windows 7 onwards.
-Please install the latest version of the following PowerShell utility scripts: [**PowerShell Community Extensions**](http://pscx.codeplex.com/releases)
+**Windows** users may use the pre-installed command line tool _**cmd.exe**_. Please replace $HOME with %HOMEPATH% for the remainder of this introduction.
 
 ### Python
 ughub requires _**Python**_ 2.x to run, recommended is Python 2.7. Please make sure that python is installed by executing the following command (Mac-OSX, Linux):
@@ -141,21 +140,21 @@ First create a build directory:
 
 On **Unix** simply run cmake:
 
-    cmake ..
+    cmake -DCMAKE_BUILD_TYPE=Release ..
 
-On **Windows** you'll first have to initialize the environment for use of Visual-C++. In order to do so run the following command (path may differ):
+On **Windows** you'll first have to initialize the environment for use with Visual-C++. In order to do so run one of the following commands (depending on whether you want to build for 64bit or 32bit architectures):
 
-    "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat" x86_amd64
+    ..\ugcore\scripts\shell\vcinit12-64.bat
 
-or if you want to build 32bit targets:
+or
 
-    "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
+    ..\ugcore\scripts\shell\vcinit12-32.bat
 
-Note that you'll have to run this command each time you opened a new shell before performing any cmake configuration or executing build commands. You may want to copy that line into a file 'vcinit.bat' and execute that instead of the command above.
+Note that you'll have to run this command each time you opened a new shell before performing any cmake configuration or executing build commands.
 
 In order to initialize your build you may now run
 
-     'cmake -G "NMake Makefiles JOM" -DSTATIC_BUILD=ON ..
+     cmake -G "NMake Makefiles JOM" -DCMAKE_BUILD_TYPE=Release -DSTATIC_BUILD=ON ..
 
 Note that static linking should be enabled by default on Windows. If you'd like to build a dynamic library, please have a look at ug4's documentation.
 
