@@ -20,7 +20,7 @@ https://www.python.org/downloads/release/python-2710/
 Please also make sure that _**git**_ is installed on your system and that it can be invoked from your terminal or shell.
 
 ### Terminal / Shell
-Unix and Linux users should be able to use their default terminal application to execute the commands below. For Windows users the use of the _**Windows PowerShell**_ is recommended. While ughub runs with the default shell too, the commands given below to set everything up may not.
+Mac-OSX and Linux users should be able to use their default terminal application to execute the commands below. For Windows users the use of the _**Windows PowerShell**_ is recommended. While ughub runs with the default shell too, the commands given below to set everything up may not.
 
 ##Downloading ughub
 Please clone the github repository, e.g. by executing the following commands:
