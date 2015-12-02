@@ -1,6 +1,7 @@
-# Installation
-The following paragraphs will explain how to obtain and install **ughub**. In the next section a short overview on how to install **UG4** with ughub and on how to build UG4 is given.
+This document should give a broad overview on how to obtain and install **ughub** and how to use it to obtain **UG4**.
+It also provides a brief introduction on how to build UG4.
 
+# Installation
 ## Prerequisites
 
 ### Terminal / Shell
