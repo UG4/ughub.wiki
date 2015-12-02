@@ -120,7 +120,7 @@ The Microsoft Visual C++ 2013 compiler is recommended for compilation of ug4 on 
 
 To allow for parallel compilation in the terminal one can use the tool [jom](https://wiki.qt.io/Jom). Extract it and add the path in which the executable lies to your Path environment variable.
 
-## Preparations
+## Preparations (Unix)
 Before compiling UG4 on Unix, please add the following line to your $HOME/.bashrc or $HOME/.bash_profile file:
 
     source $HOME/ug4/ugcore/scripts/shell/ugbash
