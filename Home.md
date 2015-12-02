@@ -89,13 +89,13 @@ Now we can initialize this directory for usage with ughub:
 This creates a local CMakeLists.txt file and creates a hidden folder '.ughub' in which package-sources are maintained. All further calls to ughub from within the directory tree located at $HOME/ug4 will now relate to this main directory.  
 To view a list of available packages, execute
 
-    ughub listpackages
+    ughub list
 
-Which and how many packages are displayed depends on the registered package-sources. To view all registered sources execute
+or 'ughub listpackages'. Which and how many packages are displayed depends on the registered package-sources. To view all registered sources execute
 
     ughub listsources
 
-To install a package, simply execute ughub install with one or more of the available packages:
+To install a package, simply execute 'ughub install' with one or more of the available packages:
 
     ughub install ConvectionDiffusion
 
@@ -110,10 +110,16 @@ Feel free to clone it, to add your publicly available packages and to place a me
 # Compilation of UG4
 
 ## Prerequisites
+### Unix
 In order to build UG4, you'll need a C++ compiler (e.g. g++ or clang) and cmake.
 
+### Windows
+The Microsoft Visual C++ 2013 compiler is recommended for compilation of ug4 on windows. It can be downloaded as part of the free "Express 2013 for Windows Desktop" edition of [Visual Studio](https://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx).
+
+To allow for parallel compilation in the terminal one can use the tool [jom](https://wiki.qt.io/Jom). Extract it and add the path in which the executable lies to your Path environment variable.
+
 ## Preparations
-Before compiling UG4, please add the following line to your $HOME/.bashrc or $HOME/.bash_profile file:
+Before compiling UG4 on Unix, please add the following line to your $HOME/.bashrc or $HOME/.bash_profile file:
 
     source $HOME/ug4/ugcore/scripts/shell/ugbash
 
@@ -121,18 +127,38 @@ and reload your .bashrc or .bash_profile files, e.g.:
 
     source $HOME/.bash_profile
 
-## Configuring and building
+This feature is not yet supported for Windows.
+
+## Setting up the build directory
 First create a build directory:
 
     cd $HOME/ug4
     mkdir build
     cd build
 
-Now run cmake:
+On **Unix** simply run cmake:
 
     cmake ..
 
-In order to activate an installed plugin, specify the cmake option -DPLUGIN_NAME=ON:
+On **Windows** you'll first have to initialize the environment for use of Visual-C++. In order to do so run the following command (path may differ):
+
+    "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat" x86_amd64
+
+or if you want to build 32bit targets:
+
+    "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
+
+Note that you'll have run this command each time you opened a new shell before performing any cmake configuration or executing build commands. You may want to copy that line into a file 'vcinit.bat' and execute that instead of the command above.
+
+In order to initialize your build you may now run
+
+     'cmake -G"NMake Makefiles JOM" -DSTATIC_BUILD=ON ..
+
+Note that static linking should be enabled by default on Windows. If you'd like to build a dynamic library, please have a look at ug4's documentation.
+
+## Configuring your build
+Each time you'll execute cmake on your ug4 folder, a list of installed plugins will be shown.
+In order to activate an installed plugin, specify the cmake option -DPLUGIN_NAME=ON, e.g.:
 
     cmake -DConvectionDiffusion=ON ..
 
@@ -145,6 +171,12 @@ Some options speed up compilation considerably. E.g. if you only consider proble
 
     cmake -DDIM="2;3" -DCPU=1 ..
 
-Once everything is prepared, call make to build UG4:
+CMake only prepares the build-settings. To actually build UG4 you'll have to execute the build command.
 
-    make -j2
+On **Unix** execute, e.g.:
+
+   make -j2
+
+On **Windows** execute, e.g.:
+
+    jom
