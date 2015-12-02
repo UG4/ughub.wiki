@@ -4,7 +4,10 @@ The following paragraphs will explain how to obtain and install ughub.
 ## Prerequisites
 
 ### Terminal / Shell
-Mac-OSX and Linux users should be able to use their default terminal application to execute the commands below. For Windows users the use of the _**PowerShell**_ is recommended (preinstalled from Windows 7 onwards). While ughub runs with the default shell too (cmd.exe), the examples given below may not.
+**Mac-OSX** and **Linux** (**Unix**) users should be able to use their default terminal application to execute the commands below.
+
+**Windows** users should use the _**PowerShell**_ in order to benefit from scripts provided with UG4. The PowerShell is preinstalled from Windows 7 onwards.
+Please install the latest version of the following PowerShell utility scripts: [**PowerShell Community Extensions**](http://pscx.codeplex.com/releases)
 
 ### Python
 ughub requires _**Python**_ 2.x to run, recommended is Python 2.7. Please make sure that python is installed by executing the following command (Mac-OSX, Linux):
@@ -148,11 +151,11 @@ or if you want to build 32bit targets:
 
     "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
 
-Note that you'll have run this command each time you opened a new shell before performing any cmake configuration or executing build commands. You may want to copy that line into a file 'vcinit.bat' and execute that instead of the command above.
+Note that you'll have to run this command each time you opened a new shell before performing any cmake configuration or executing build commands. You may want to copy that line into a file 'vcinit.bat' and execute that instead of the command above.
 
 In order to initialize your build you may now run
 
-     'cmake -G"NMake Makefiles JOM" -DSTATIC_BUILD=ON ..
+     'cmake -G "NMake Makefiles JOM" -DSTATIC_BUILD=ON ..
 
 Note that static linking should be enabled by default on Windows. If you'd like to build a dynamic library, please have a look at ug4's documentation.
 
