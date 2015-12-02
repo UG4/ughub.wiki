@@ -175,7 +175,7 @@ CMake only prepares the build-settings. To actually build UG4 you'll have to exe
 
 On **Unix** execute, e.g.:
 
-   make -j2
+    make -j2
 
 On **Windows** execute, e.g.:
 
