@@ -2,10 +2,18 @@
 The following paragraphs will explain how to obtain and install ughub.
 
 ## Prerequisites
+
+### Terminal / Shell
+Mac-OSX and Linux users should be able to use their default terminal application to execute the commands below. For Windows users the use of the _**PowerShell**_ is recommended (preinstalled from Windows 7 onwards). While ughub runs with the default shell too (cmd.exe), the examples given below may not.
+
 ### Python
-ughub requires _**Python**_ 2.x to run, recommended is Python 2.7. Please make sure that python is installed by executing the following command:
+ughub requires _**Python**_ 2.x to run, recommended is Python 2.7. Please make sure that python is installed by executing the following command (Mac-OSX, Linux):
 
     python --version
+
+If you're using Windows, please execute:
+
+    py -2 --version
 
 If it is not yet installed, please do one of the following:
 
@@ -18,9 +26,6 @@ https://www.python.org/downloads/release/python-2710/
 
 ### Git
 Please also make sure that _**git**_ is installed on your system and that it can be invoked from your terminal or shell.
-
-### Terminal / Shell
-Mac-OSX and Linux users should be able to use their default terminal application to execute the commands below. For Windows users the use of the _**Windows PowerShell**_ is recommended. While ughub runs with the default shell too, the commands given below to set everything up may not.
 
 ##Downloading ughub
 Please clone the github repository, e.g. by executing the following commands:
@@ -49,6 +54,21 @@ or create a link to $HOME/ughub/ughub from within a path which is already contai
 If you choose to edit your PATH variable, please make sure to reload your .bash_profile or .bashrc files, e.g.:
 
     source $HOME/.bash_profile
+
+## Installing ughub (Windows)
+ughub should run out of the box on Windows too. However, in order to execute it from any path, you should add
+
+    $HOME/ughub
+
+to your _**Path**_ environment variable (replace $HOME with the actual path). In order to do so, enter
+
+    SystemPropertiesAdvanced
+
+in your shell. This opens the _System Properties_ dialog and highlights the _Advanced_ tab. Click the _Environment Variables_ button at the bottom of the dialog. This opens a dialog which lets you edit the _**Path**_ variable. Note that paths are separated by a semicolon ';'. If the old value of your Path variable was _SomePaths_, the new content should look like this:
+
+    _SomePaths_;C:\Users\YOURNAME\ughub
+
+When you're done, press 'OK' to close the dialog and restart your Shell in order to apply the changes.
 
 
 # First steps
