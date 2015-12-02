@@ -64,11 +64,11 @@ to your _**Path**_ environment variable (replace $HOME with the actual path). In
 
     SystemPropertiesAdvanced
 
-in your shell. This opens the _System Properties_ dialog and highlights the _Advanced_ tab. Click the _Environment Variables_ button at the bottom of the dialog. This opens a dialog which lets you edit the _**Path**_ variable. Note that paths are separated by a semicolon ';'. If the old value of your Path variable was _SomePaths_, the new content should look like this:
+in your shell. This opens the _System Properties_ dialog and highlights the _Advanced_ tab. Click the _Environment Variables_ button at the bottom of the dialog. This opens a dialog which lets you edit the _**Path**_ variable. Note that paths are separated by a semicolon ';'. If the old value of your Path variable was _SomePaths_, the new content should look somewhat like this:
 
-    _SomePaths_;C:\Users\YOURNAME\ughub
+    SomePaths;C:\Users\YOURNAME\ughub
 
-When you're done, press 'OK' to close the dialog and restart your Shell in order to apply the changes.
+When you're done, press 'OK' to close the dialog. Make sure to restart your Shell in order to apply the changes.
 
 
 # First steps
