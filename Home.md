@@ -210,6 +210,7 @@ Once the project files have been generated or updated, please execute the follow
     'Project Presentation->Hierarchical' in the dropdown menu of the 'Project Explorer'.
 
 ![Eclipse import 0](https://github.com/UG4/ughub/blob/master/docu/ug4-eclipse-integration/img/eclipse-import-0.png)
+
 ![Eclipse import 1](https://github.com/UG4/ughub/blob/master/docu/ug4-eclipse-integration/img/eclipse-import-1.png)
 
 ![Eclipse import 2](https://github.com/UG4/ughub/blob/master/docu/ug4-eclipse-integration/img/eclipse-import-2.png)
