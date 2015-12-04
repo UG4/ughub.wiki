@@ -2,7 +2,7 @@ This document should give a broad overview on how to obtain and install **ughub*
 It also provides a brief introduction on how to build UG4.
 
 # Contents
-* [[Installation|Installation]]
+* [Installation](#installation)
 
 # Installation
 ## Prerequisites
@@ -27,8 +27,7 @@ As a Linux user, use your package manager to install it, e.g.:
 
     sudo apt-get install python
 
-Mac and Windows users can download an installer from  
-https://www.python.org/downloads/release/python-2710/
+Mac and Windows users can download an installer from <https://www.python.org/downloads/release/python-2710/>
 
 ### Git
 Please also make sure that _**git**_ is installed on your system and that it can be invoked from your terminal or shell.
