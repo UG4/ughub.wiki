@@ -205,7 +205,7 @@ Once the project files have been generated or updated, please execute the follow
 - Open Eclipse,
 - Click 'File->Import...->General->Existing Project Into Workspace'
 - Choose ug4's root directory, and enable the options 'Search for nested projects'
-    and 'Hide projects that already exist in the workspace'.
+    and 'Hide projects that already exist in the workspace'. Press 'Finish'.
 - From Eclipse MARS on (Eclipse v4.5) you may activate the option
     'Project Presentation->Hierarchical' in the dropdown menu of the 'Project Explorer'.
 
