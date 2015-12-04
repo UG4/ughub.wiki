@@ -3,6 +3,9 @@ It also provides a brief introduction on how to build UG4.
 
 # Contents
 * [Installation](#installation)
+* [First Steps](#first-steps)
+* [Compilation of UG4](#compilation-of-ug4)
+* [Importing ug4 into your IDE](#importing-ug4-into-your-ide)
 
 # Installation
 ## Prerequisites
@@ -185,3 +188,7 @@ On **Unix** execute, e.g.:
 On **Windows** execute, e.g.:
 
     jom
+
+
+# Importing ug4 into your IDE
+...
