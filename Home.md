@@ -198,6 +198,7 @@ In order to import ug4's different plugins and applications into Eclipse without
 
     ughub genprojectfiles eclipse
 
-project-files for all apps, plugins, and core-projects are automatically generated or updated. Please follow the steps below to import the generated project files into Eclipse
+project-files for all apps, plugins, and core-projects are automatically generated or updated. Please follow the steps below to import the generated project files into Eclipse. In order to fully benefit from nested projects Eclipse Mars (4.5.1) or higher is recommended.
 
 ### Initial import
+![Eclipse import 0](https://dl.dropboxusercontent.com/u/2632101/ug4-eclipse-integration/eclipse-import-0.png)
