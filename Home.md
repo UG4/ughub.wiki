@@ -194,10 +194,10 @@ On **Windows** execute, e.g.:
 ughub features the command '**genprojectfiles**' which automatically generates project-files for a specified target. Currently only the 'eclipse' target is supported. Other targets may follow.
 
 ## Eclipse
-In order to import ug4's different plugins and applications into Eclipse without breaking the git integration one may use Eclipse's *nested projects*. By calling
+In order to import ug4's different plugins and applications into Eclipse without breaking its git integration one may use Eclipse's *nested projects*. By calling
 
     ughub genprojectfiles eclipse
 
-project-files for all apps, plugins, and core-projects are automatically generated. Please follow the steps below to import the generated project files into Eclipse
+project-files for all apps, plugins, and core-projects are automatically generated or updated. Please follow the steps below to import the generated project files into Eclipse
 
 ### Initial import
