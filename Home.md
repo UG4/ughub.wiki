@@ -1,6 +1,9 @@
 This document should give a broad overview on how to obtain and install **ughub** and how to use it to obtain **UG4**.
 It also provides a brief introduction on how to build UG4.
 
+# Contents
+* [[Prerequisites|Prerequisites]]
+
 # Installation
 ## Prerequisites
 
