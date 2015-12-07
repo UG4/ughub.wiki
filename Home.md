@@ -16,13 +16,13 @@ It also provides a brief introduction on how to build UG4.
 **Windows** users may use the pre-installed command line tool _**cmd.exe**_. Please replace $HOME with %HOMEPATH% for the remainder of this introduction.
 
 ### Python
-ughub requires _**Python**_ 2.x to run, recommended is Python 2.7. Please make sure that python is installed by executing the following command (Mac-OSX, Linux):
+ughub requires _**Python**_ to run (at least version 2.6 should be available, higher is recommended). Please make sure that python is installed by executing the following command (Mac-OSX, Linux):
 
     python --version
 
 If you're using Windows, please execute:
 
-    py -2 --version
+    py --version
 
 If it is not yet installed, please do one of the following:
 
@@ -30,7 +30,7 @@ As a Linux user, use your package manager to install it, e.g.:
 
     sudo apt-get install python
 
-Mac and Windows users can download an installer from <https://www.python.org/downloads/release/python-2710/>
+Mac and Windows users can download an installer from <https://www.python.org/downloads/release> (e.g. Python 2.7 or the latest Python 3 installer)
 
 ### Git
 Please also make sure that _**git**_ is installed on your system and that it can be invoked from your terminal or shell.
