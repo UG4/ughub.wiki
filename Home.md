@@ -120,6 +120,9 @@ https://github.com/UG4/ug4-packages
 This is ughub's default source and always registered upon execution of 'ughub init'. Feel free to clone it, to add your publicly available packages and to place a merge request.
 
 # Compilation of UG4
+For a more detailed introduction to ug4's build settings and to ug4 in general, please also refer to ug4's manual:
+
+    http://ug4.github.io/docs
 
 ## Prerequisites
 ### Unix
