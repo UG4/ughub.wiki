@@ -105,7 +105,7 @@ or 'ughub listpackages'. Which and how many packages are displayed depends on th
 
 To install a package, simply execute 'ughub install' with one or more of the available packages:
 
-    ughub install ConvectionDiffusion
+    ughub install Examples
 
 Dependent packages will now be automatically installed.
 
