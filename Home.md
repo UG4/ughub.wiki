@@ -122,7 +122,7 @@ This is ughub's default source and always registered upon execution of 'ughub in
 In order to build UG4, you'll need a C++ compiler (e.g. g++ or clang) and cmake.
 
 ### Windows
-The Microsoft Visual C++ compiler is recommended for compilation of ug4 on windows (tested with VC++ 2013). It can be downloaded as part of the free "Express for Windows Desktop" edition of [Visual Studio](https://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx).
+The Microsoft Visual C++ compiler is recommended for compilation of ug4 on windows (tested with VC++ 2013). It can be downloaded as part of the free "Express 2015 for Windows Desktop" edition of [Visual Studio](https://www.visualstudio.com/downloads/#visual-studio-express-2015-for-windows-desktop).
 
 To allow for parallel compilation in the terminal one can use the tool [jom](https://wiki.qt.io/Jom). Extract it and add the path in which the executable lies to your Path environment variable.
 
