@@ -13,9 +13,11 @@ It also provides a brief introduction on how to build UG4.
 ### Terminal / Shell
 **Mac-OSX** and **Linux** (**Unix**) users should be able to use their default terminal application to execute the commands below.
 
-**Windows** users may use the pre-installed command line tool _**cmd.exe**_. If you're using 'Microsoft Visual Studio' you may instead use the 'VS2015 x64 Command Prompt' (64bit) or the 'VS2013 x86 Command Prompt' (32bit). Both can be found in 'Start -> All Programs -> Visual Studio 2013 -> Visual Studio-Tools'.
+**Windows** users may use the pre-installed command line tool _**cmd.exe**_. If you're using 'Microsoft Visual Studio' you may instead use the 'VS2015 x64 Command Prompt' (64bit) or the 'VS2013 x86 Command Prompt' (32bit). Both can be found in
 
-If you're using 'Windows', Please replace $HOME with %HOMEPATH% for the remainder of this introduction.
+    'Start -> All Programs -> Visual Studio 2013 -> Visual Studio-Tools'.
+
+If you're using Windows, Please replace $HOME with %HOMEPATH% for the remainder of this introduction.
 
 ### Python
 ughub requires _**Python**_ to run (at least version 2.6 should be available, higher is recommended). Please make sure that python is installed by executing the following command (Mac-OSX, Linux):
@@ -126,7 +128,7 @@ In order to build UG4, you'll need a C++ compiler (e.g. g++ or clang) and cmake.
 ### Windows
 The Microsoft Visual C++ compiler is recommended for compilation of ug4 on windows (tested with VC++ 2013). It can be downloaded as part of the free "Express 2015 for Windows Desktop" edition of [Visual Studio](https://www.visualstudio.com/downloads/#visual-studio-express-2015-for-windows-desktop).
 
-To allow for parallel compilation in the terminal one can use the tool [jom](https://wiki.qt.io/Jom). Extract it and add the path in which the executable lies to your Path environment variable.
+To allow for parallel compilation in the terminal one can optionally use the tool [jom](https://wiki.qt.io/Jom). Extract it and add the path in which the executable lies to your Path environment variable.
 
 ## Preparations (Unix)
 Before compiling UG4 on Unix, please add the following line to your $HOME/.bashrc or $HOME/.bash_profile file:
@@ -150,19 +152,16 @@ On **Unix** simply run cmake:
 
     cmake -DCMAKE_BUILD_TYPE=Release ..
 
-On **Windows** you'll first have to initialize the environment for use with Visual-C++. In order to do so run one of the following commands (depending on whether you want to build for 64bit or 32bit architectures):
+On **Windows** make sure that you're running the *VS2015 x64 Command Prompt* (or similar).
 
-    ..\ugcore\scripts\shell\vcinit12-64.bat
-
-or
-
-    ..\ugcore\scripts\shell\vcinit12-32.bat
-
-Note that you'll have to run this command each time you opened a new shell before performing any cmake configuration or executing build commands.
-
-In order to initialize your build you may now run
+In order to initialize your build please run
 
      cmake -G "NMake Makefiles JOM" -DCMAKE_BUILD_TYPE=Release -DSTATIC_BUILD=ON ..
+or
+
+    cmake -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DSTATIC_BUILD=ON ..
+
+depending on whether you installed JOM or not. Alternatively one could also generate Visual Studio Project files. However, this option is not discussed further in this introduction.
 
 Note that static linking should be enabled by default on Windows. If you'd like to build a dynamic library, please have a look at ug4's documentation.
 
@@ -170,16 +169,16 @@ Note that static linking should be enabled by default on Windows. If you'd like 
 Each time you'll execute cmake on your ug4 folder, a list of installed plugins will be shown.
 In order to activate an installed plugin, specify the cmake option -DPLUGIN_NAME=ON, e.g.:
 
-    cmake -DConvectionDiffusion=ON ..
+    cmake -DConvectionDiffusion=ON .
 
 You may also activate or deactivate all installed plugins at once:
 
-    cmake -DENABLE_ALL_PLUGINS=ON ..
-    cmake -DDISABLE_ALL_PLUGINS=ON ..
+    cmake -DENABLE_ALL_PLUGINS=ON .
+    cmake -DDISABLE_ALL_PLUGINS=ON .
 
 Some options speed up compilation considerably. E.g. if you only consider problems in two and three dimensional space and only need scalar matrix coefficients, you may use the following cmake options:
 
-    cmake -DDIM="2;3" -DCPU=1 ..
+    cmake -DDIM="2;3" -DCPU=1 .
 
 CMake only prepares the build-settings. To actually build UG4 you'll have to execute the build command.
 
@@ -190,6 +189,12 @@ On **Unix** execute, e.g.:
 On **Windows** execute, e.g.:
 
     jom
+
+or
+
+    nmake
+
+depending on which type of generator you used in your first call to cmake.
 
 
 # Importing ug4 into your IDE
