@@ -13,7 +13,9 @@ It also provides a brief introduction on how to build UG4.
 ### Terminal / Shell
 **Mac-OSX** and **Linux** (**Unix**) users should be able to use their default terminal application to execute the commands below.
 
-**Windows** users may use the pre-installed command line tool _**cmd.exe**_. Please replace $HOME with %HOMEPATH% for the remainder of this introduction.
+**Windows** users may use the pre-installed command line tool _**cmd.exe**_. If you're using 'Microsoft Visual Studio' you may instead use the 'VS2015 x64 Command Prompt' (64bit) or the 'VS2013 x86 Command Prompt' (32bit). Both can be found in 'Start -> All Programs -> Visual Studio 2013 -> Visual Studio-Tools'.
+
+If you're using 'Windows', Please replace $HOME with %HOMEPATH% for the remainder of this introduction.
 
 ### Python
 ughub requires _**Python**_ to run (at least version 2.6 should be available, higher is recommended). Please make sure that python is installed by executing the following command (Mac-OSX, Linux):
