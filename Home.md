@@ -13,9 +13,9 @@ It also provides a brief introduction on how to build UG4.
 ### Terminal / Shell
 **Mac-OSX** and **Linux** (**Unix**) users should be able to use their default terminal application to execute the commands below.
 
-**Windows** users may use the pre-installed command line tool _**cmd.exe**_. If you're using 'Microsoft Visual Studio' you may instead use the 'VS2015 x64 Command Prompt' (64bit) or the 'VS2013 x86 Command Prompt' (32bit). Both can be found in
+**Windows** users may use the pre-installed command line tool _**cmd.exe**_. If you're using 'Microsoft Visual Studio' you may instead use the 'VS2015 x64 Command Prompt' (64bit) or the 'VS2013 x86 Command Prompt' (32bit) (or similar). Both can be found in
 
-    'Start -> All Programs -> Visual Studio 2015 -> Visual Studio-Tools'.
+    'Start -> All Programs -> Visual Studio 2015'.
 
 If you're using Windows, Please replace $HOME with %HOMEPATH% for the remainder of this introduction.
 
@@ -129,7 +129,7 @@ http://ug4.github.io/docs
 In order to build UG4, you'll need a C++ compiler (e.g. g++ or clang) and cmake.
 
 ### Windows
-The Microsoft Visual C++ compiler is recommended for compilation of ug4 on windows (tested with VC++ 2013). It can be downloaded as part of the free "Express 2015 for Windows Desktop" edition of [Visual Studio](https://www.visualstudio.com/downloads/#visual-studio-express-2015-for-windows-desktop).
+The Microsoft Visual C++ compiler is recommended for compilation of ug4 on windows. It can be downloaded as part of the free "Express 2015 for Windows Desktop" edition of Visual Studio ([download here](https://www.visualstudio.com/downloads/#visual-studio-express-2015-for-windows-desktop)).
 
 To allow for parallel compilation in the terminal one can optionally use the tool [jom](https://wiki.qt.io/Jom). Extract it and add the path in which the executable lies to your Path environment variable.
 
