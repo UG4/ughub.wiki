@@ -39,7 +39,14 @@ Mac and Windows users can download an installer from <https://www.python.org/dow
 ### Git
 Please also make sure that _**git**_ is installed on your system and that it can be invoked from your terminal or shell.
 
-##Downloading ughub
+### CMake
+You will need _**cmake_** to generate the build files for your compiler. On Unix systems you may install cmake using your package manager:
+
+    sudo apt-get install cmake
+
+For Windows and OSX you may download an installer at <https://cmake.org/>.
+
+## Downloading ughub
 Please clone the github repository, e.g. by executing the following commands:
 
     cd $HOME
@@ -200,8 +207,11 @@ or
 depending on which type of generator you used in your first call to cmake.
 
 
-# Importing ug4 into your IDE
-ughub features the command '**genprojectfiles**' which automatically generates project-files for a specified target. Currently only the 'eclipse' target is supported. Other targets may follow.
+# Importing ug4 into your IDE (optional)
+
+**If you are using Sublime-Text or similar lightweight editors, this step is not necessary.**
+
+_**ughub**_ features the command '**genprojectfiles**' which automatically generates project-files for a specified target. Currently only the 'eclipse' target is supported. Other targets may follow.
 
 ## Eclipse
 In order to import ug4's different plugins and applications into Eclipse without breaking its git integration one may use Eclipse's *nested projects*. By calling
