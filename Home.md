@@ -5,7 +5,7 @@ It also provides a brief introduction on how to build UG4.
 * [Installation](#installation)
 * [First Steps](#first-steps)
 * [Compilation of UG4](#compilation-of-ug4)
-* [Importing ug4 into your IDE](#importing-ug4-into-your-ide)
+* [Importing ug4 into your IDE (optional)](#importing-ug4-into-your-ide-optional)
 
 # Installation
 ## Prerequisites
@@ -209,7 +209,7 @@ depending on which type of generator you used in your first call to cmake.
 
 # Importing ug4 into your IDE (optional)
 
-**If you are using Sublime-Text or similar lightweight editors, this step is not necessary.**
+**Note: If you are using 'Sublime-Text' or similar lightweight editors, simply open the ug4 folder in your editor and save the new project.**
 
 _**ughub**_ features the command '**genprojectfiles**' which automatically generates project-files for a specified target. Currently only the 'eclipse' target is supported. Other targets may follow.
 
